@@ -1,12 +1,15 @@
 package com.java_movie_api;
 
+import java.util.List;
+
 public class Movie {
     private String imdbID;
-    private String title;
-    private int year;
-    private String realeased;
-    private String director;
-    private String genre;
+    private String Title;
+    private String Year;
+    private String Type;
+    private String Director;
+    private String Genre;
+    private List<Rating> Ratings;
 
     // Getters & setters
 
@@ -14,48 +17,68 @@ public class Movie {
         return imdbID;
     }
 
-    public void setImbID(String imdbID){
+    public void setImbID(String imdbID) {
         this.imdbID = imdbID;
     }
 
     public String getTitle() {
-        return title;
+        return Title;
     }
 
     public void setTitle(String title) {
-        this.title = title;
+        this.Title = title;
     }
 
-    public int getYear() {
-        return year;
+    public String getYear() {
+        return Year;
     }
 
-    public void setYear(int year) {
-        this.year = year;
+    public void setYear(String year) {
+        this.Year = year;
     }
 
-    public String getRealeased() {
-        return realeased;
+    public String getType() {
+        return Type;
     }
 
-    public void setRealeased(String realeased) {
-        this.realeased = realeased;
+    public void setType(String type) {
+        Type = type;
     }
 
     public String getDirector() {
-        return director;
+        return Director;
     }
 
     public void setDirector(String director) {
-        this.director = director;
+        this.Director = director;
     }
 
     public String getGenre() {
-        return genre;
+        return Genre;
     }
 
     public void setGenre(String genre) {
-        this.genre = genre;
+        this.Genre = genre;
+    }
+
+    public List<Rating> geRatings() {
+        return Ratings;
+    }
+
+    public void setRatings(List<Rating> ratings) {
+        Ratings = ratings;
+    }
+
+    @Override
+    public String toString() {
+        return Type + "{" +
+
+                "title='" + Title + '\'' +
+                ", year=" + Year +
+                ", director='" + Director + '\'' +
+                ", genre='" + Genre + '\'' +
+                ", ratings" + Ratings +
+                '}';
     }
 
 }

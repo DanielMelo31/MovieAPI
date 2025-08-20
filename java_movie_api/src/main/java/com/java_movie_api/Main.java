@@ -5,16 +5,16 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) throws IOException {
+        Movie movie = new Movie();
         Scanner scanner = new Scanner(System.in);
 
         MovieService movieService = new MovieService();
 
         System.out.println("Plase type the movie/serie you're looking for");
-        String movie = scanner.nextLine();
+        String movieName = scanner.nextLine();
 
-        String result = movieService.getMovieAPI(movie);
+        Movie result = movieService.getMovieAPI(movieName);
 
         System.out.println(result);
-        
     }
 }

@@ -27,6 +27,7 @@ public class MovieService {
             if (!response.isSuccessful()) {
                 throw new IOException("API error" + response.code());
             }
+
             String json = response.body().string();
             Movie movie = gson.fromJson(json, Movie.class);
 
