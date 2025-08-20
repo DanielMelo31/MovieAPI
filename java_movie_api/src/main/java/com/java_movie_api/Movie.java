@@ -1,6 +1,7 @@
 package com.java_movie_api;
 
 public class Movie {
+    private String imdbID;
     private String title;
     private int year;
     private String realeased;
@@ -8,6 +9,14 @@ public class Movie {
     private String genre;
 
     // Getters & setters
+
+    public String getImbID() {
+        return imdbID;
+    }
+
+    public void setImbID(String imdbID){
+        this.imdbID = imdbID;
+    }
 
     public String getTitle() {
         return title;
