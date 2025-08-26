@@ -1,6 +1,8 @@
 package com.java_movie_api;
 
 import java.io.IOException;
+import java.util.ArrayList;
+import java.util.List;
 
 import com.google.gson.Gson;
 
@@ -15,6 +17,8 @@ public class MovieService {
 
     private final OkHttpClient client = new OkHttpClient();
     private final Gson gson = new Gson();
+
+    private Favorite favorite = new Favorite();
 
     public Movie getMovieAPI(String movieName) throws IOException {
 
@@ -34,5 +38,16 @@ public class MovieService {
             return movie;
 
         }
+    }
+
+    public void addToFav(Movie movie) {
+
+        favorite.addFavoriteMovie(movie);
+        System.out.println("Movie " + movie.getTitle() + " added to favorites");
+
+    }
+
+    public Favorite getFavoriteMovies() {
+        return favorite;
     }
 }
